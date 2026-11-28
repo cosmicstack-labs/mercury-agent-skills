@@ -195,6 +195,7 @@ These skills work with [Mercury Agent](https://github.com/cosmicstack-labs/mercu
 | Performance Testing | Load, stress, spike testing with k6/Locust, bottleneck analysis, and performance test automation | [SKILL.md](./categories/testing-qa/performance-testing/SKILL.md) |
 | API Testing | REST and GraphQL testing, Postman/Insomnia patterns, contract testing, schema validation, and monitoring | [SKILL.md](./categories/testing-qa/api-testing/SKILL.md) |
 | Accessibility Testing | WCAG 2.1/2.2 audit, axe, Lighthouse, manual testing, screen reader testing, and remediation | [SKILL.md](./categories/testing-qa/accessibility-testing/SKILL.md) |
+| Prove It | Verify-before-done discipline: smallest real check for the claim, shown evidence, plainly stated scope and unverified parts | [SKILL.md](./categories/testing-qa/prove-it/SKILL.md) |
 
 ## Shop & Restaurant
 
