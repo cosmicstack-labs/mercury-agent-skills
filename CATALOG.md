@@ -253,6 +253,7 @@ These skills work with [Mercury Agent](https://github.com/cosmicstack-labs/mercu
 | Mental Health | Mindfulness, stress management, CBT principles, sleep hygiene, boundaries, and professional help | [SKILL.md](./categories/health-wellness/mental-health/SKILL.md) |
 | Sleep Optimization | Circadian rhythms, sleep hygiene protocols, sleep tracking, environment design, and recovery | [SKILL.md](./categories/health-wellness/sleep-optimization/SKILL.md) |
 | Habit Formation | Atomic habits, cue-routine-reward loops, habit stacking, accountability systems, and behavior change | [SKILL.md](./categories/health-wellness/habit-formation/SKILL.md) |
+| Asia-Pacific Clinical MCP | Evidence-based clinical references, lab guides, and WHO Asia-Pacific metabolic calculators via read-only Health Vietnam MCP | [SKILL.md](./categories/health-wellness/asia-pacific-clinical-mcp/SKILL.md) |
 
 ## Education & Learning
 
