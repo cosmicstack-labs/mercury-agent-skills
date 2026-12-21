@@ -163,6 +163,7 @@ These skills work with [Mercury Agent](https://github.com/cosmicstack-labs/mercu
 || Robotic Process Automation | Bot design, UI automation, OCR, attended vs unattended bots, and RPA governance | [SKILL.md](./categories/automation/rpa/SKILL.md) |
 || Daily Briefing | Automated daily tech briefing with multi-source collection, knowledge-base deduplication, AI summarization, and TTS speech synthesis | [SKILL.md](./categories/automation/daily-briefing/SKILL.md) |
 | YouTube Research Automation | Agent workflows for YouTube transcripts, video and channel search, playlist extraction, and free new-upload monitoring, with cost discipline and timestamped attribution | [SKILL.md](./categories/automation/youtube-research-automation/SKILL.md) |
+| Verify Media Delivery | Reconcile the original render job, verify the delivered artifact, and separate usage charges from review labor | [SKILL.md](./categories/automation/verify-media-delivery/SKILL.md) |
 
 ## Data
 
