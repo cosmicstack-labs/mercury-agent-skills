@@ -49,7 +49,7 @@ captions and listing metadata only.
 
 ## Setup
 
-1. Create a key at <https://getyoutubetranscript.com> (free tier, no card).
+1. Create a key at <https://getyoutubetranscript.com> (100 free credits to start, then paid plans).
 2. Export it so tools and scripts can read it:
 
 ```bash
