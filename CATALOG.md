@@ -146,6 +146,7 @@ These skills work with [Mercury Agent](https://github.com/cosmicstack-labs/mercu
 | Operations Management | Process optimization, KPIs, supply chain, quality management, and operational excellence | [SKILL.md](./categories/business/operations-management/SKILL.md) |
 | Hiring & Culture | Interview frameworks, onboarding, performance reviews, DEI, and culture building | [SKILL.md](./categories/business/hiring-culture/SKILL.md) |
 | Fundraising | Pitch decks, financial projections, cap tables, term sheets, investor relations, and strategy | [SKILL.md](./categories/business/fundraising/SKILL.md) |
+| Mary4Beauty | Public treatment information, treatment comparisons, and first-visit and booking guidance for a beauty studio | [SKILL.md](./categories/business/mary4beauty/SKILL.md) |
 
 ## Automation
 
