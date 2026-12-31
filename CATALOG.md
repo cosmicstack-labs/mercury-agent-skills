@@ -233,6 +233,7 @@ These skills work with [Mercury Agent](https://github.com/cosmicstack-labs/mercu
 | Career Planning | Skills assessment, career frameworks, OKRs, mentorship, board of directors, and career pivots | [SKILL.md](./categories/career/career-planning/SKILL.md) |
 | LinkedIn Optimization | Profile optimization, content strategy, networking, thought leadership, and personal branding | [SKILL.md](./categories/career/linkedin-optimization/SKILL.md) |
 | Salary Negotiation | Market research, compensation benchmarking, BATNA, total comp analysis, and offer evaluation | [SKILL.md](./categories/career/salary-negotiation/SKILL.md) |
+| Job Alert Review | Compare saved searches for first appearances, changed terms and repeated postings | [SKILL.md](./categories/career/job-alert-review/SKILL.md) |
 
 ## Finance & Legal
 
